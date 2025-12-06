@@ -1,0 +1,5 @@
+__pycache__/
+weights/*.pt
+media/
+yolov9/
+venv/
